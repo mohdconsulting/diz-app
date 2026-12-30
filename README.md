@@ -4,6 +4,7 @@ Statisk, responsiv webbplats på svenska (ingen build, inga cookies, ingen spår
 
 - `index.html` – innehåll (svenska)
 - `en/index.html` – engelsk version (nås via EN-knappen)
+- `ai-app/index.html` – erbjudandesida för AI-byggda appar (`/ai-app/`), fristående med eget typsnitt
 - `styles.css` – design (ljust/mörkt läge, mobilanpassad)
 - `favicon.svg`
 
